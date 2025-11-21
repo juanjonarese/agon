@@ -1,0 +1,22 @@
+{
+  "name": "gerado-blanche",
+  "version": "1.0.0",
+  "description": "Landing page profesional para Agon Argentina Sports - Consultora de Marketing & Management Deportivo.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "@vitejs/plugin-react": "^5.1.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sweetalert2": "^11.26.3",
+    "vite": "^7.2.4"
+  }
+}
